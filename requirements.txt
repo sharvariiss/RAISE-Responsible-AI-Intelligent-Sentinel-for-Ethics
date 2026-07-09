@@ -1,0 +1,78 @@
+# -----------------------------
+# Core
+# -----------------------------
+numpy
+pandas
+scipy
+
+# -----------------------------
+# Visualization
+# -----------------------------
+matplotlib
+plotly
+wordcloud
+
+# -----------------------------
+# NLP
+# -----------------------------
+nltk
+spacy
+sentence-transformers
+transformers
+accelerate
+
+# -----------------------------
+# LLM & RAG
+# -----------------------------
+langchain
+langchain-community
+langchain-core
+langgraph
+chromadb
+faiss-cpu
+
+# -----------------------------
+# Hugging Face
+# -----------------------------
+huggingface-hub
+datasets
+tokenizers
+
+# -----------------------------
+# Machine Learning
+# -----------------------------
+scikit-learn
+
+# -----------------------------
+# Utilities
+# -----------------------------
+tqdm
+python-dotenv
+pyyaml
+requests
+
+# -----------------------------
+# Jupyter
+# -----------------------------
+jupyter
+ipykernel
+
+# -----------------------------
+# Jira / Confluence
+# -----------------------------
+atlassian-python-api
+
+# -----------------------------
+# Evaluation
+# -----------------------------
+evaluate
+
+# -----------------------------
+# Data Validation
+# -----------------------------
+pydantic
+
+# -----------------------------
+# Optional
+# -----------------------------
+networkx
